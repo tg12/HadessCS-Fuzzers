@@ -41,6 +41,7 @@ A curated list of fuzzing tools, frameworks, and resources categorized by fuzzin
 - [Fuzzotron](https://github.com/denandz/fuzzotron)
 - [Sulley](https://github.com/OpenRCE/sulley)
 - [Boofuzz](https://github.com/jtpereyda/boofuzz)
+- [OpenMailRelayFuzzer](https://github.com/tg12/OpenMailRelayFuzzer)
 
 ---
 
